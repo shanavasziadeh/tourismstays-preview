@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourismstays — Resort Stays in Kakkadampoyil, Kerala</title>
+  <meta name="description" content="Tourismstays offers quiet resort stays in the mist-covered hills of Kakkadampoyil, Kerala. Explore Sitra and Nanma and book directly via WhatsApp.">
+  <meta name="theme-color" content="#1F3A2E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F3A2E'/%3E%3Ctext x='32' y='46' font-family='Georgia, serif' font-size='42' text-anchor='middle' fill='%23F8F7F4'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    :root {
+      --bg: #F8F7F4;
+      --bg-alt: #F1EFE9;
+      --ink: #222222;
+      --green: #1F3A2E;
+      --green-dark: #16291F;
+      --footer: #14251D;
+      --muted: #6B6A64;
+      --line: rgba(31, 58, 46, 0.14);
+      --white: #FFFFFF;
+      --serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --container: 1180px;
+      --ease: cubic-bezier(0.2, 0.65, 0.2, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 5.5rem;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+    }
+
+    body.no-scroll { overflow: hidden; }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button { font-family: inherit; }
+
+    ::selection { background: var(--green); color: var(--bg); }
+
+    :focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(100% - 2.75rem, var(--container));
+      margin-inline: auto;
+    }
+
+    .section { padding: clamp(4.75rem, 10vw, 8.5rem) 0; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin: 0;
+      color: var(--green);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 2.1rem;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.7;
+    }
+
+    h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      padding: 1.05rem 1.9rem;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      font-family: var(--sans);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.35s ease, color 0.35s ease, border-color 0.35s ease, transform 0.35s var(--ease), box-shadow 0.35s ease;
+    }
+
+    .btn svg { width: 16px; height: 16px; flex: 0 0 auto; }
+
+    .btn-light {
+      background: var(--bg);
+      color: var(--green);
+    }
+
+    .btn-light:hover {
+      background: var(--white);
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -18px rgba(0, 0, 0, 0.55);
+    }
+
+    .btn-outline {
+      border-color: rgba(31, 58, 46, 0.35);
+      background: transparent;
+      color: var(--green);
+    }
+
+    .btn-outline:hover {
+      background: var(--green);
+      border-color: var(--green);
+      color: var(--bg);
+      transform: translateY(-2px);
+    }
+
+    .js .reveal {
+      opacity: 0;
+      translate: 0 26px;
+      transition: opacity 0.9s var(--ease), translate 0.9s var(--ease);
+    }
+
+    .js .reveal.is-visible {
+      opacity: 1;
+      translate: 0 0;
+    }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 1000;
+      padding: 1.4rem 0;
+      border-bottom: 1px solid transparent;
+      transition: background 0.4s ease, padding 0.4s ease, border-color 0.4s ease, backdrop-filter 0.4s ease;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      line-height: 1;
+      color: var(--white);
+      text-decoration: none;
+      transition: color 0.35s ease;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(1.5rem, 3vw, 2.6rem);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 0.25rem 0;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.84rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 1px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s var(--ease);
+    }
+
+    .nav-links a:hover { color: var(--white); }
+    .nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      width: 2.75rem;
+      height: 2.75rem;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 50%;
+      background: transparent;
+      cursor: pointer;
+      transition: border-color 0.3s ease, background 0.3s ease;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 1.15rem;
+      height: 1.5px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: transform 0.4s var(--ease), background 0.3s ease, opacity 0.3s ease;
+    }
+
+    .nav-toggle.open span:nth-child(1) { transform: translateY(3.25px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { transform: translateY(-3.25px) rotate(-45deg); }
+
+    .site-header.scrolled {
+      padding: 0.85rem 0;
+      background: rgba(248, 247, 244, 0.9);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom-color: var(--line);
+    }
+
+    .site-header.scrolled .brand { color: var(--ink); }
+
+    .site-header.scrolled .nav-links a { color: rgba(34, 34, 34, 0.78); }
+    .site-header.scrolled .nav-links a:hover { color: var(--green); }
+
+    .site-header.scrolled .nav-toggle { border-color: rgba(34, 34, 34, 0.25); }
+    .site-header.scrolled .nav-toggle span { background: var(--ink); }
+
+    body.menu-open .site-header {
+      padding: 1.4rem 0;
+      background: transparent;
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      border-bottom-color: transparent;
+    }
+
+    body.menu-open .site-header .brand { color: var(--bg); }
+    body.menu-open .site-header .nav-toggle { border-color: rgba(248, 247, 244, 0.35); }
+    body.menu-open .site-header .nav-toggle span { background: var(--bg); }
+    body.menu-open .site-header .nav-links a { color: rgba(248, 247, 244, 0.88); }
+    body.menu-open .site-header .nav-links a:hover { color: var(--white); }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      min-height: 100svh;
+      padding: 9rem 0 clamp(4rem, 9vh, 6.5rem);
+      overflow: hidden;
+      background: var(--green);
+      isolation: isolate;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(90deg, rgba(10, 18, 14, 0.5) 0%, rgba(10, 18, 14, 0) 62%),
+        linear-gradient(180deg, rgba(10, 18, 14, 0.6) 0%, rgba(10, 18, 14, 0.14) 36%, rgba(10, 18, 14, 0.78) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      color: var(--white);
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      margin: 0 0 1.4rem;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+    }
+
+    .hero-eyebrow::before {
+      content: "";
+      width: 2.25rem;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.65);
+    }
+
+    .hero h1 {
+      margin: 0 0 1.6rem;
+      font-family: var(--serif);
+      font-size: clamp(3.9rem, 11vw, 8.7rem);
+      font-weight: 500;
+      line-height: 0.92;
+      letter-spacing: -0.025em;
+      text-shadow: 0 2px 44px rgba(0, 0, 0, 0.28);
+    }
+
+    .hero-tagline {
+      max-width: 36rem;
+      margin: 0 0 2.5rem;
+      color: rgba(255, 255, 255, 0.87);
+      font-size: clamp(1rem, 1.5vw, 1.18rem);
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    /* ---------- About ---------- */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: clamp(2.5rem, 7vw, 6rem);
+      align-items: start;
+    }
+
+    .about-head h2 {
+      margin-top: 1.2rem;
+      max-width: 12ch;
+    }
+
+    .about-lead {
+      margin: 0;
+      color: #3A3A35;
+      font-size: clamp(1.06rem, 1.5vw, 1.24rem);
+      font-weight: 300;
+      line-height: 1.85;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 2.75rem;
+    }
+
+    .fact {
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .fact span {
+      display: block;
+      margin-bottom: 0.35rem;
+      color: var(--muted);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .fact strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      font-weight: 500;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    /* ---------- Stays ---------- */
+    .stays { background: var(--bg-alt); }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: clamp(2.5rem, 5vw, 4rem);
+    }
+
+    .section-head h2 { margin-top: 1rem; }
+
+    .section-note {
+      max-width: 26rem;
+      margin: 0;
+      padding-bottom: 0.4rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    .property-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+      gap: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    .property-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: var(--white);
+      border: 1px solid rgba(31, 58, 46, 0.08);
+      border-radius: 8px;
+      transition: transform 0.5s var(--ease), box-shadow 0.5s ease;
+    }
+
+    .property-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 34px 64px -32px rgba(31, 58, 46, 0.42);
+    }
+
+    .gallery-stage {
+      position: relative;
+      overflow: hidden;
+      background: #E7E4DD;
+    }
+
+    .gallery-track {
+      position: relative;
+      aspect-ratio: 4 / 4.2;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .gallery-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.03);
+      pointer-events: none;
+      user-select: none;
+      transition: opacity 0.7s ease, transform 1.3s var(--ease);
+    }
+
+    .gallery-img.is-active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .gallery-counter {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      z-index: 3;
+      padding: 0.38rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(16, 26, 21, 0.55);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      color: var(--white);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      pointer-events: none;
+    }
+
+    .gallery-nav {
+      position: absolute;
+      right: 1rem;
+      bottom: 1rem;
+      z-index: 3;
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .gallery-nav button {
+      display: grid;
+      place-items: center;
+      width: 2.55rem;
+      height: 2.55rem;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--green);
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      transition: background 0.3s ease, color 0.3s ease, transform 0.3s var(--ease);
+    }
+
+    .gallery-nav button:hover {
+      background: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .gallery-nav button:active { transform: scale(0.94); }
+    .gallery-nav svg { width: 18px; height: 18px; }
+
+    .thumbs {
+      display: flex;
+      gap: 0.55rem;
+      padding: 0.8rem 0.9rem;
+      overflow-x: auto;
+      background: var(--white);
+      scrollbar-width: thin;
+      scrollbar-color: rgba(31, 58, 46, 0.28) transparent;
+    }
+
+    .thumbs::-webkit-scrollbar { height: 4px; }
+    .thumbs::-webkit-scrollbar-track { background: transparent; }
+    .thumbs::-webkit-scrollbar-thumb { background: rgba(31, 58, 46, 0.25); border-radius: 4px; }
+
+    .thumb {
+      position: relative;
+      flex: 0 0 auto;
+      width: 58px;
+      height: 58px;
+      padding: 0;
+      overflow: hidden;
+      border: 2px solid transparent;
+      border-radius: 5px;
+      background: #E7E4DD;
+      opacity: 0.55;
+      cursor: pointer;
+      transition: opacity 0.3s ease, border-color 0.3s ease, transform 0.3s var(--ease);
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .thumb:hover { opacity: 0.9; transform: translateY(-1px); }
+    .thumb.is-active { opacity: 1; border-color: var(--green); }
+    .thumb:focus-visible { outline-offset: 1px; }
+
+    .property-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: clamp(1.4rem, 3vw, 2rem);
+    }
+
+    .property-location {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin: 0;
+      color: var(--green);
+      font-size: 0.67rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .property-location svg { width: 14px; height: 14px; flex: 0 0 auto; }
+
+    .property-name {
+      margin: 0.7rem 0 0.8rem;
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3vw, 2.6rem);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+    }
+
+    .property-desc {
+      margin: 0 0 1.7rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.78;
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      width: 100%;
+      margin-top: auto;
+      padding: 1rem 1.4rem;
+      border-radius: 5px;
+      background: var(--green);
+      color: var(--white);
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      transition: background 0.35s ease, transform 0.35s var(--ease), box-shadow 0.35s ease;
+    }
+
+    .btn-wa svg { width: 18px; height: 18px; flex: 0 0 auto; }
+
+    .btn-wa:hover {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 30px -16px rgba(31, 58, 46, 0.75);
+    }
+
+    .btn-wa:active { transform: translateY(0); }
+
+    .stays-noscript {
+      margin: 1.5rem 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* ---------- Location ---------- */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: clamp(2.5rem, 6vw, 5rem);
+      align-items: center;
+    }
+
+    .location-copy h2 {
+      margin: 1rem 0 1.4rem;
+      max-width: 14ch;
+    }
+
+    .location-copy > p {
+      max-width: 30rem;
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.82;
+    }
+
+    .location-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 2.1rem;
+    }
+
+    .coords {
+      color: var(--muted);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .map-frame {
+      padding: 0.65rem;
+      border: 1px solid rgba(31, 58, 46, 0.1);
+      border-radius: 10px;
+      background: var(--white);
+      box-shadow: 0 36px 72px -46px rgba(31, 58, 46, 0.5);
+    }
+
+    .map-frame iframe {
+      display: block;
+      width: 100%;
+      height: clamp(320px, 42vw, 470px);
+      border: 0;
+      border-radius: 6px;
+      filter: grayscale(0.18) contrast(1.02);
+    }
+
+    /* ---------- Contact band ---------- */
+    .contact-band {
+      padding: clamp(4rem, 8vw, 6.5rem) 0;
+      background: var(--green);
+      color: var(--bg);
+    }
+
+    .contact-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .contact-band .eyebrow { color: rgba(248, 247, 244, 0.72); }
+
+    .contact-band h2 {
+      margin: 1rem 0 0.9rem;
+      color: var(--bg);
+      font-size: clamp(2.2rem, 4.4vw, 3.5rem);
+    }
+
+    .contact-sub {
+      max-width: 30rem;
+      margin: 0;
+      color: rgba(248, 247, 244, 0.74);
+      line-height: 1.78;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .contact-phone {
+      padding-bottom: 2px;
+      border-bottom: 1px solid rgba(248, 247, 244, 0.32);
+      color: rgba(248, 247, 244, 0.86);
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      transition: color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .contact-phone:hover { color: var(--white); border-color: var(--white); }
+
+    /* ---------- Footer ---------- */
+    .site-footer {
+      padding: clamp(3rem, 6vw, 4.5rem) 0 2rem;
+      background: var(--footer);
+      color: rgba(248, 247, 244, 0.68);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid rgba(248, 247, 244, 0.12);
+    }
+
+    .footer-brand .brand {
+      display: inline-block;
+      color: var(--bg);
+      font-size: 1.5rem;
+    }
+
+    .footer-brand p {
+      margin: 0.55rem 0 0;
+      color: rgba(248, 247, 244, 0.58);
+      font-size: 0.88rem;
+    }
+
+    .footer-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.7rem 1.15rem;
+      border: 1px solid rgba(248, 247, 244, 0.22);
+      border-radius: 999px;
+      color: var(--bg);
+      font-size: 0.9rem;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .footer-wa svg { width: 17px; height: 17px; flex: 0 0 auto; }
+    .footer-wa:hover { background: rgba(248, 247, 244, 0.08); border-color: rgba(248, 247, 244, 0.5); }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding-top: 1.5rem;
+      color: rgba(248, 247, 244, 0.46);
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+    }
+
+    .footer-bottom p { margin: 0; }
+
+    /* ---------- Lightbox ---------- */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(1rem, 4vw, 3rem);
+      background: rgba(9, 15, 12, 0.94);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    .lightbox.open { opacity: 1; visibility: visible; }
+
+    .lightbox figure {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      max-width: min(1100px, 100%);
+      max-height: 100%;
+      margin: 0;
+    }
+
+    .lightbox img {
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      border-radius: 6px;
+      box-shadow: 0 44px 110px -34px rgba(0, 0, 0, 0.85);
+    }
+
+    #lightboxCaption {
+      color: rgba(248, 247, 244, 0.8);
+      font-size: 0.74rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    .lb-close,
+    .lb-nav {
+      position: absolute;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      width: 3rem;
+      height: 3rem;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      cursor: pointer;
+      transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s var(--ease);
+    }
+
+    .lb-close svg, .lb-nav svg { width: 20px; height: 20px; }
+
+    .lb-close { top: clamp(1rem, 3vw, 2rem); right: clamp(1rem, 3vw, 2rem); }
+    .lb-prev { top: 50%; left: clamp(0.75rem, 3vw, 2rem); transform: translateY(-50%); }
+    .lb-next { top: 50%; right: clamp(0.75rem, 3vw, 2rem); transform: translateY(-50%); }
+
+    .lb-close:hover, .lb-nav:hover {
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.6);
+    }
+
+    .lb-prev:hover, .lb-next:hover { transform: translateY(-50%) scale(1.06); }
+
+    .lightbox :focus-visible {
+      outline: 2px solid var(--bg);
+      outline-offset: 3px;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      .about-grid,
+      .location-grid { grid-template-columns: 1fr; }
+
+      .about-head h2,
+      .location-copy h2 { max-width: none; }
+
+      .map-frame { order: 2; }
+    }
+
+    @media (max-width: 860px) {
+      .nav-toggle { display: flex; }
+
+      .nav-inner .brand,
+      .nav-toggle {
+        position: relative;
+        z-index: 950;
+      }
+
+      .nav-links {
+        position: fixed;
+        inset: 0;
+        z-index: 900;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1.5rem;
+        background: var(--green);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-3%);
+        transition: opacity 0.4s ease, transform 0.5s var(--ease), visibility 0.4s ease;
+      }
+
+      .nav-links.open {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+      }
+
+      .nav-links a {
+        color: rgba(248, 247, 244, 0.86);
+        font-family: var(--serif);
+        font-size: clamp(2rem, 8vw, 2.7rem);
+        font-weight: 500;
+        letter-spacing: 0;
+        line-height: 1.1;
+      }
+
+      .nav-links a::after { display: none; }
+      .nav-links a:hover { color: var(--white); }
+    }
+
+    @media (max-width: 640px) {
+      .hero { min-height: 92svh; padding-top: 7.5rem; }
+      .hero-img { object-position: 58% center; }
+      .hero h1 { font-size: clamp(2.5rem, 14.2vw, 5.7rem); }
+
+      .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.1rem;
+      }
+
+      .section-note { padding-bottom: 0; }
+
+      .facts { grid-template-columns: 1fr; gap: 1.15rem; margin-top: 2.25rem; }
+
+      .contact-inner { flex-direction: column; align-items: flex-start; }
+
+      .gallery-nav { right: 0.8rem; bottom: 0.8rem; }
+      .gallery-nav button { width: 2.35rem; height: 2.35rem; }
+      .gallery-counter { top: 0.8rem; right: 0.8rem; }
+
+      .lightbox img { max-width: calc(100vw - 5.5rem); max-height: 70vh; }
+      .lb-close, .lb-nav { width: 2.6rem; height: 2.6rem; }
+      .lb-close { top: 0.9rem; right: 0.9rem; }
+      .lb-prev { left: 0.65rem; }
+      .lb-next { right: 0.65rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .reveal { opacity: 1; translate: none; transition: none; }
+      .property-card, .btn, .btn-wa, .gallery-img, .thumb, .nav-links, .site-header { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Tourismstays</a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#stays">Stays</a>
+        <a href="#about">About Kakkadampoyil</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Tourismstays — resort stays in Kakkadampoyil, Kerala">
+      <img class="hero-img" src="./images/sitra/Untitled3.jpg" alt="A red-tiled hillside villa at Sitra surrounded by the forested hills of Kakkadampoyil" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Kakkadampoyil &middot; Kerala</p>
+        <h1>Tourismstays</h1>
+        <p class="hero-tagline">Quiet resort stays in the mist-wrapped hills of the Western Ghats &mdash; where the air is cool, the mornings are slow, and the view never ends.</p>
+        <a class="btn btn-light" href="#stays">
+          Explore our stays
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-head reveal">
+          <p class="eyebrow">The Destination</p>
+          <h2>Mist, mountains &amp; slower mornings.</h2>
+        </div>
+        <div class="about-body reveal">
+          <p class="about-lead">Kakkadampoyil is a mist-covered hill station tucked into the Western Ghats on the Kozhikode&ndash;Malappuram border, roughly 60 km from Kozhikode. Known for its waterfalls, forest trails and cool year-round climate, it is a quieter alternative to Kerala&rsquo;s busier hill towns. Days here are spent trekking to viewpoints, chasing monsoon cascades and unwinding over cardamom-scented evenings.</p>
+          <div class="facts">
+            <div class="fact">
+              <span>Setting</span>
+              <strong>Western Ghats, Kerala</strong>
+            </div>
+            <div class="fact">
+              <span>Best time</span>
+              <strong>September to March</strong>
+            </div>
+            <div class="fact">
+              <span>Known for</span>
+              <strong>Waterfalls, trails &amp; misty views</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stays section" id="stays">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Featured Stays</p>
+            <h2>Stay a little longer.</h2>
+          </div>
+          <p class="section-note">Handpicked retreats in the hills of Kakkadampoyil. Message us on WhatsApp for availability, tariffs and directions.</p>
+        </div>
+        <div class="property-grid reveal" id="propertyGrid"></div>
+        <noscript>
+          <p class="stays-noscript">Please enable JavaScript to browse our stays, or WhatsApp us at +91 70125 99739.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="location section" id="location">
+      <div class="container location-grid">
+        <div class="location-copy reveal">
+          <p class="eyebrow">Find Us</p>
+          <h2>In the heart of Kakkadampoyil.</h2>
+          <p>Kakkadampoyil sits about 60 km east of Kozhikode, where the Kozhikode&ndash;Malappuram border meets the Western Ghats. Use the map to find your way &mdash; or message us and we&rsquo;ll share exact directions to your stay.</p>
+          <div class="location-actions">
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=11.3347,76.1095" target="_blank" rel="noopener">
+              Open in Google Maps
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <span class="coords">11.3347&deg; N, 76.1095&deg; E</span>
+          </div>
+        </div>
+        <div class="map-frame reveal">
+          <iframe title="Map of Kakkadampoyil, Kerala" src="https://www.google.com/maps?q=11.3347,76.1095&amp;z=14&amp;output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact">
+      <div class="container contact-inner reveal">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Ready for the hills?</h2>
+          <p class="contact-sub">Tell us your dates and we&rsquo;ll help you choose the right stay for your Kakkadampoyil escape.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-light" href="https://wa.me/917012599739" target="_blank" rel="noopener">
+            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.004 2.667c-7.36 0-13.333 5.973-13.333 13.333 0 2.347.613 4.64 1.774 6.667L2.667 29.333l6.853-1.747a13.27 13.27 0 0 0 6.484 1.68h.005c7.36 0 13.333-5.973 13.333-13.333 0-3.562-1.387-6.91-3.906-9.427a13.24 13.24 0 0 0-9.432-3.906Zm7.827 19.04c-.333.933-1.947 1.827-2.693 1.893-.68.067-1.56.093-2.507-.16-.573-.16-1.307-.427-2.253-.84-3.96-1.707-6.547-5.68-6.747-5.947-.2-.267-1.613-2.147-1.613-4.093 0-1.947 1.027-2.907 1.387-3.307.36-.4.787-.493 1.053-.493.267-.007.533 0 .76.013.24.013.573-.093.893.68.333.8.92 2.107 1.093 2.253.173.147.147.347.027.547-.127.2-.2.32-.333.493-.133.173-.273.36-.44.573-.147.2-.307.413-.127.72.18.307.787 1.307 1.693 2.12 1.16 1.04 2.133 1.36 2.44 1.507.307.147.48.12.667-.08.187-.2.787-.92.993-1.24.207-.32.413-.267.693-.16.28.107 1.773.84 2.08.987.307.147.507.22.587.347.08.12.08.707-.253 1.64Z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <a class="contact-phone" href="tel:+917012599739">+91 70125 99739</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">Tourismstays</a>
+        <p>Resort stays in Kakkadampoyil, Kerala.</p>
+      </div>
+      <a class="footer-wa" href="https://wa.me/917012599739" target="_blank" rel="noopener" aria-label="Chat with Tourismstays on WhatsApp at +91 70125 99739">
+        <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.004 2.667c-7.36 0-13.333 5.973-13.333 13.333 0 2.347.613 4.64 1.774 6.667L2.667 29.333l6.853-1.747a13.27 13.27 0 0 0 6.484 1.68h.005c7.36 0 13.333-5.973 13.333-13.333 0-3.562-1.387-6.91-3.906-9.427a13.24 13.24 0 0 0-9.432-3.906Zm7.827 19.04c-.333.933-1.947 1.827-2.693 1.893-.68.067-1.56.093-2.507-.16-.573-.16-1.307-.427-2.253-.84-3.96-1.707-6.547-5.68-6.747-5.947-.2-.267-1.613-2.147-1.613-4.093 0-1.947 1.027-2.907 1.387-3.307.36-.4.787-.493 1.053-.493.267-.007.533 0 .76.013.24.013.573-.093.893.68.333.8.92 2.107 1.093 2.253.173.147.147.347.027.547-.127.2-.2.32-.333.493-.133.173-.273.36-.44.573-.147.2-.307.413-.127.72.18.307.787 1.307 1.693 2.12 1.16 1.04 2.133 1.36 2.44 1.507.307.147.48.12.667-.08.187-.2.787-.92.993-1.24.207-.32.413-.267.693-.16.28.107 1.773.84 2.08.987.307.147.507.22.587.347.08.12.08.707-.253 1.64Z"/></svg>
+        +91 70125 99739
+      </a>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Tourismstays. All rights reserved.</p>
+      <p>Kakkadampoyil &middot; Kerala &middot; India</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Property photo viewer" aria-hidden="true">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close photo viewer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <figure>
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <script>
+    const properties = [
+      {
+        name: 'Sitra',
+        description: 'A private hillside villa wrapped in forest greenery, with a pool, a lantern-lit pavilion and wide mountain views.',
+        images: [
+          './images/sitra/Untitled3.jpg',
+          './images/sitra/Untitled9.jpg',
+          './images/sitra/Untitled7.jpg',
+          './images/sitra/Untitled5.jpg',
+          './images/sitra/Untitled6.jpg',
+          './images/sitra/Untitled8.jpg',
+          './images/sitra/Untitled10.jpg',
+          './images/sitra/Untitled1.jpg',
+          './images/sitra/Untitled4.jpg',
+          './images/sitra/Untitled.jpg'
+        ]
+      },
+      {
+        name: 'Nanma',
+        description: 'A calm poolside escape with open terraces, garden views and the cool hills of Kakkadampoyil at your doorstep.',
+        images: [
+          './images/nanma/Untitled5.jpg',
+          './images/nanma/Untitled9.jpg',
+          './images/nanma/Untitled4.jpg',
+          './images/nanma/Untitled6.jpg',
+          './images/nanma/Untitled7.jpg',
+          './images/nanma/Untitled8.jpg',
+          './images/nanma/Untitled2.jpg',
+          './images/nanma/Untitled3.jpg',
+          './images/nanma/Untitled.jpg'
+        ]
+      }
+    ];
+
+    const WHATSAPP_BASE = 'https://wa.me/917012599739?text=Hello%20Tourismstays%2C%20I%20would%20like%20to%20inquire%20about%20booking%20';
+    const LOCATION = 'Kakkadampoyil, Kerala';
+
+    const ICONS = {
+      pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+      whatsapp: '<svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.004 2.667c-7.36 0-13.333 5.973-13.333 13.333 0 2.347.613 4.64 1.774 6.667L2.667 29.333l6.853-1.747a13.27 13.27 0 0 0 6.484 1.68h.005c7.36 0 13.333-5.973 13.333-13.333 0-3.562-1.387-6.91-3.906-9.427a13.24 13.24 0 0 0-9.432-3.906Zm7.827 19.04c-.333.933-1.947 1.827-2.693 1.893-.68.067-1.56.093-2.507-.16-.573-.16-1.307-.427-2.253-.84-3.96-1.707-6.547-5.68-6.747-5.947-.2-.267-1.613-2.147-1.613-4.093 0-1.947 1.027-2.907 1.387-3.307.36-.4.787-.493 1.053-.493.267-.007.533 0 .76.013.24.013.573-.093.893.68.333.8.92 2.107 1.093 2.253.173.147.147.347.027.547-.127.2-.2.32-.333.493-.133.173-.273.36-.44.573-.147.2-.307.413-.127.72.18.307.787 1.307 1.693 2.12 1.16 1.04 2.133 1.36 2.44 1.507.307.147.48.12.667-.08.187-.2.787-.92.993-1.24.207-.32.413-.267.693-.16.28.107 1.773.84 2.08.987.307.147.507.22.587.347.08.12.08.707-.253 1.64Z"/></svg>',
+      prev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
+      next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>'
+    };
+
+    const pad = (n) => String(n).padStart(2, '0');
+
+    function whatsappLink(name) {
+      return WHATSAPP_BASE + encodeURIComponent(name) + '%20in%20Kakkadampoyil.';
+    }
+
+    function renderProperties() {
+      const grid = document.getElementById('propertyGrid');
+      grid.innerHTML = properties.map((property, propertyIndex) => {
+        const total = property.images.length;
+        const slides = property.images.map((src, i) => `
+          <img class="gallery-img${i === 0 ? ' is-active' : ''}" src="${src}" alt="${property.name} — photograph ${i + 1}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} draggable="false">`).join('');
+        const thumbs = property.images.map((src, i) => `
+          <button class="thumb${i === 0 ? ' is-active' : ''}" type="button" data-index="${i}" aria-label="View photo ${i + 1} of ${total} for ${property.name}"${i === 0 ? ' aria-current="true"' : ''}>
+            <img src="${src}" alt="" loading="lazy" draggable="false">
+          </button>`).join('');
+
+        return `
+          <article class="property-card" data-property="${propertyIndex}" data-index="0">
+            <div class="gallery">
+              <div class="gallery-stage">
+                <div class="gallery-track" role="button" tabindex="0" aria-label="Open a larger view of ${property.name} photos">
+                  ${slides}
+                </div>
+                <span class="gallery-counter" aria-live="polite">${pad(1)} / ${pad(total)}</span>
+                <div class="gallery-nav">
+                  <button type="button" data-action="prev" aria-label="Previous photo of ${property.name}">${ICONS.prev}</button>
+                  <button type="button" data-action="next" aria-label="Next photo of ${property.name}">${ICONS.next}</button>
+                </div>
+              </div>
+              <div class="thumbs" role="group" aria-label="${property.name} photo thumbnails">
+                ${thumbs}
+              </div>
+            </div>
+            <div class="property-body">
+              <p class="property-location">${ICONS.pin}${LOCATION}</p>
+              <h3 class="property-name">${property.name}</h3>
+              <p class="property-desc">${property.description}</p>
+              <a class="btn-wa" href="${whatsappLink(property.name)}" target="_blank" rel="noopener">
+                ${ICONS.whatsapp}
+                Book Now via WhatsApp
+              </a>
+            </div>
+          </article>`;
+      }).join('');
+    }
+
+    function setSlide(card, index) {
+      const slides = card.querySelectorAll('.gallery-img');
+      const thumbs = card.querySelectorAll('.thumb');
+      const counter = card.querySelector('.gallery-counter');
+      const thumbsWrap = card.querySelector('.thumbs');
+      const total = slides.length;
+      const next = ((index % total) + total) % total;
+
+      card.dataset.index = next;
+
+      slides.forEach((slide, i) => slide.classList.toggle('is-active', i === next));
+      thumbs.forEach((thumb, i) => {
+        const active = i === next;
+        thumb.classList.toggle('is-active', active);
+        if (active) {
+          thumb.setAttribute('aria-current', 'true');
+        } else {
+          thumb.removeAttribute('aria-current');
+        }
+      });
+
+      counter.textContent = `${pad(next + 1)} / ${pad(total)}`;
+
+      const activeThumb = thumbs[next];
+      if (activeThumb && thumbsWrap) {
+        const targetLeft = activeThumb.offsetLeft - thumbsWrap.clientWidth / 2 + activeThumb.clientWidth / 2;
+        thumbsWrap.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+      }
+    }
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lbClose = document.getElementById('lbClose');
+    const lbPrev = document.getElementById('lbPrev');
+    const lbNext = document.getElementById('lbNext');
+    let lightboxState = { property: 0, index: 0 };
+
+    function updateLightbox() {
+      const property = properties[lightboxState.property];
+      const total = property.images.length;
+      lightboxState.index = ((lightboxState.index % total) + total) % total;
+      lightboxImg.src = property.images[lightboxState.index];
+      lightboxImg.alt = `${property.name} — photograph ${lightboxState.index + 1}`;
+      lightboxCaption.textContent = `${property.name} · ${lightboxState.index + 1} / ${total}`;
+    }
+
+    function openLightbox(propertyIndex, imageIndex) {
+      lightboxState = { property: propertyIndex, index: imageIndex };
+      updateLightbox();
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('no-scroll');
+      lbClose.focus();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('no-scroll');
+      lightboxImg.src = '';
+    }
+
+    function stepLightbox(delta) {
+      lightboxState.index += delta;
+      updateLightbox();
+    }
+
+    function initGallery() {
+      const grid = document.getElementById('propertyGrid');
+
+      grid.addEventListener('click', (event) => {
+        const card = event.target.closest('.property-card');
+        if (!card) return;
+
+        const current = Number(card.dataset.index) || 0;
+        const prevButton = event.target.closest('[data-action="prev"]');
+        const nextButton = event.target.closest('[data-action="next"]');
+        const thumb = event.target.closest('.thumb');
+
+        if (prevButton) {
+          event.stopPropagation();
+          setSlide(card, current - 1);
+          return;
+        }
+
+        if (nextButton) {
+          event.stopPropagation();
+          setSlide(card, current + 1);
+          return;
+        }
+
+        if (thumb) {
+          setSlide(card, Number(thumb.dataset.index));
+          return;
+        }
+
+        if (event.target.closest('.gallery-track')) {
+          openLightbox(Number(card.dataset.property), current);
+        }
+      });
+
+      grid.addEventListener('keydown', (event) => {
+        const track = event.target.closest('.gallery-track');
+        if (!track) return;
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          const card = track.closest('.property-card');
+          openLightbox(Number(card.dataset.property), Number(card.dataset.index) || 0);
+        }
+      });
+
+      lbClose.addEventListener('click', closeLightbox);
+      lbPrev.addEventListener('click', () => stepLightbox(-1));
+      lbNext.addEventListener('click', () => stepLightbox(1));
+
+      lightbox.addEventListener('click', (event) => {
+        if (event.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (event.key === 'Escape') closeLightbox();
+        if (event.key === 'ArrowRight') stepLightbox(1);
+        if (event.key === 'ArrowLeft') stepLightbox(-1);
+      });
+    }
+
+    function initHeader() {
+      const header = document.getElementById('siteHeader');
+      const toggle = document.getElementById('navToggle');
+      const navLinks = document.getElementById('navLinks');
+
+      const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      const closeMenu = () => {
+        navLinks.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open menu');
+        document.body.classList.remove('menu-open', 'no-scroll');
+      };
+
+      toggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        toggle.classList.toggle('open', isOpen);
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+        document.body.classList.toggle('menu-open', isOpen);
+        document.body.classList.toggle('no-scroll', isOpen);
+      });
+
+      navLinks.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', closeMenu);
+      });
+
+      window.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && navLinks.classList.contains('open')) closeMenu();
+      });
+    }
+
+    function initReveal() {
+      const elements = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        elements.forEach((el) => el.classList.add('is-visible'));
+        return;
+      }
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+      elements.forEach((el) => observer.observe(el));
+    }
+
+    renderProperties();
+    initHeader();
+    initGallery();
+    initReveal();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
